@@ -1,0 +1,72 @@
+*{
+	margin: 0px;
+	box-sizing: border-box;
+}
+
+header{
+	background: black;
+	height: 10vh;/*yükseklik ekran boyutuna göre 10vh olacaktır*/
+	color: white;
+	font-size: 1.5rem ; /*yazı boyutu 1 rem = 16px*/
+ 	text-align: center; /*yatayda ortalama*/
+	line-height: 10vh; /* dikeyde ortalama */
+}
+
+nav{
+	background: whitesmoke;
+	height: 10vh;
+	line-height: 10vh;
+}
+
+nav ul{
+	display: flex; /* sıralama etiketlerini yan yana getirdi */
+	justify-content: center; /* yatayda ortalamak için kullanılır  */
+}
+
+nav ul li{
+	margin-left: 20px;
+	list-style: none;
+}
+
+nav ul li a{
+	display: inline-block;
+	background: black;
+	width: 200px;
+	text-decoration: none;
+	color: white;
+	text-align: center;
+	font-size: 1.2rem;
+
+	border-radius: 15px;
+}
+
+nav ul li a:hover{
+	background: lightgrey;
+	color: black;
+
+	transition: 0.8s;
+	text-decoration: underline;
+	border-right: 5px inset black;
+}
+
+main{
+	background: lightgrey;
+	height: 75vh;
+	padding: 15px;
+
+}
+footer{
+	height: 5vh;
+	background: black;
+	text-align: center;
+	line-height: 5vh;
+	color: white;
+}
+
+iframe{
+	width: 100%;
+	height: 70vh;
+	margin: 0px;
+
+	border: 0px;
+}
